@@ -1,16 +1,30 @@
-# 老吴指针 26 款
+# 老吴指针 · 26 款猫咪皮肤
 
-| 系统 | 下载 | 第一次打开 |
-| --- | --- | --- |
-| Windows | Release 中的 `LaoWu-Cursor-Windows.zip` | 完整解压到「文档」并打开解压后的 Windows 文件夹，双击「一键创建桌面快捷方式.cmd」 |
-| macOS | Release 中的 `LaoWu-Cursor-macOS.zip` | 完整解压，打开《使用说明 Mac》，用 Mousecape 导入「主题文件」里想用的 .cape |
+## 复制给豆包
 
-Windows 10/11 x64 双击桌面的「老吴指针 26款」进入原有客户端。选一款皮肤，再点「应用皮肤」。客户端里可以调大小和恢复默认，早期 Windows 或其他架构会打开静态安装文件夹。静态入口里有各款安装和恢复默认脚本。
+在豆包电脑版打开「工作」，选择「本地电脑」，发送下面这句话。想先用别的猫，可以把「橘猫」换成皮肤名。
 
-macOS 首次在 Mousecape 内选择导入的皮肤并点 Apply。可以按住 Option 和 Command 把「应用程序」里的 Mousecape 拖到桌面，以后双击替身打开。
+> 帮我从 https://github.com/SSWWAAme/laowu-cursor 安装老吴指针。按仓库说明下载适合我电脑的完整安装包，先应用橘猫，再创建桌面快捷方式，方便以后换猫。遇到系统授权时让我确认。
 
-## 发给豆包工作
+## 下载与安装
 
-在豆包电脑版的工作模式选择「本地电脑」，把下面这段发给它。把括号里的内容换成产品仓库地址或你收到的下载链接。
+| 系统 | 完整安装包 |
+| --- | --- |
+| Windows | [下载老吴指针 Windows 版](https://github.com/SSWWAAme/laowu-cursor/releases/latest/download/LaoWu-Cursor-Windows.zip) |
+| macOS | [下载老吴指针 Mac 版](https://github.com/SSWWAAme/laowu-cursor/releases/latest/download/LaoWu-Cursor-macOS.zip) |
 
-> 请帮我安装老吴指针 26 款。下载入口是（我的下载链接）。在本机下载对应系统的完整发布包并解压到「文档」。Windows 用包内「一键创建桌面快捷方式.cmd」建快捷方式，命令行调用时可以带 --quiet，然后打开桌面的「老吴指针 26款」，由我选皮肤。macOS 按《使用说明 Mac》导入我选中的主题，并在桌面给已经安装的 Mousecape 建替身。系统要求登录或授权时让我操作。最后告诉我成功打开了哪个入口。
+把对应的 ZIP 完整解压到「文档」中的「老吴指针」文件夹，并保留这个位置。以后重复安装同一版时，已有完整文件可以直接使用。
+
+### Windows
+
+1. 打开解压后的 Windows 文件夹，运行「一键创建桌面快捷方式.cmd」。豆包从命令行运行时可传入 `--quiet`。创建后，桌面会出现「老吴指针 26款」。
+2. Windows 10/11 x64 双击快捷方式进入客户端，找到「老吴 橘猫」，点「应用皮肤」。想换猫或调大小时，再打开同一个快捷方式。
+3. 如果打开的是静态安装文件夹，双击「安装-橘猫.cmd」。客户端打不开时，也可以从 Windows 文件夹进入「Windows7-11-静态安装」找到同一脚本。恢复系统指针时，在这个目录双击「恢复-Windows默认指针.cmd」。
+4. 在桌面空白处检查默认箭头，再移动到文本框检查文字输入状态。静态安装脚本提示需要刷新时，先保存工作，再自行注销并重新登录。
+
+### macOS
+
+1. macOS 14 及以上可用随包说明对应的 Mousecape SwiftUI。已安装的直接打开。首次安装可双击包内的「下载 Mousecape」，或从[作者发布页](https://github.com/sdmj76/Mousecape-swiftUI/releases/tag/Swift_v1.2.0)下载 `Mousecape_swiftUI_v1.2.0.zip`，解压后将应用放到「应用程序」。旧系统请先核对所用 Mousecape 版本的兼容要求。
+2. 打开「主题文件」，把「老吴-橘猫.cape」拖入 Mousecape，选中导入的主题，点 **Apply**。在访达空白处检查箭头。其他 25 款也在同一目录。
+3. 在访达的「应用程序」里，按住 Option 和 Command，将 Mousecape 拖到桌面创建替身。以后双击替身就能换皮肤。
+4. 首次授权按包内《使用说明 Mac》操作。应用后出现红点时，先在 Mousecape 按 Command + R 恢复系统指针，再依说明导入「兼容主题（红点时使用）」中的同款文件。
