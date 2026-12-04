@@ -1,0 +1,4 @@
+﻿老吴指针 26 款 · Mac 桌面快捷入口
+
+第一次按《使用说明 Mac》打开 Mousecape，把「主题文件」里的 .cape 导入并点 Apply。
+想在桌面一键打开 Mousecape，请打开访达的「应用程序」，按住 Option 和 Command，把 Mousecape 拖到桌面。以后双击桌面上的替身即可。
